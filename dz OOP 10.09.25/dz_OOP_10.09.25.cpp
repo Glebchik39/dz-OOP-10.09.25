@@ -107,15 +107,6 @@ public:
 	{
 		arrivefloor = a;
 	}
-
-
-
-
-
-
-
-
-
 };
 
 int main()
